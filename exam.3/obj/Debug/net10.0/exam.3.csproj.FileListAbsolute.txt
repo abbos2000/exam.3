@@ -1,0 +1,14 @@
+C:\Users\пк\Desktop\examw.3\exam.3\bin\Debug\net10.0\exam.3.exe
+C:\Users\пк\Desktop\examw.3\exam.3\bin\Debug\net10.0\exam.3.deps.json
+C:\Users\пк\Desktop\examw.3\exam.3\bin\Debug\net10.0\exam.3.runtimeconfig.json
+C:\Users\пк\Desktop\examw.3\exam.3\bin\Debug\net10.0\exam.3.dll
+C:\Users\пк\Desktop\examw.3\exam.3\bin\Debug\net10.0\exam.3.pdb
+C:\Users\пк\Desktop\examw.3\exam.3\obj\Debug\net10.0\exam.3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\пк\Desktop\examw.3\exam.3\obj\Debug\net10.0\exam.3.AssemblyInfoInputs.cache
+C:\Users\пк\Desktop\examw.3\exam.3\obj\Debug\net10.0\exam.3.AssemblyInfo.cs
+C:\Users\пк\Desktop\examw.3\exam.3\obj\Debug\net10.0\exam.3.csproj.CoreCompileInputs.cache
+C:\Users\пк\Desktop\examw.3\exam.3\obj\Debug\net10.0\exam.3.dll
+C:\Users\пк\Desktop\examw.3\exam.3\obj\Debug\net10.0\refint\exam.3.dll
+C:\Users\пк\Desktop\examw.3\exam.3\obj\Debug\net10.0\exam.3.pdb
+C:\Users\пк\Desktop\examw.3\exam.3\obj\Debug\net10.0\exam.3.genruntimeconfig.cache
+C:\Users\пк\Desktop\examw.3\exam.3\obj\Debug\net10.0\ref\exam.3.dll
